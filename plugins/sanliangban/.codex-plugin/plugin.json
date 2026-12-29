@@ -1,17 +1,17 @@
 {
-  "name": "ctang-cloud",
-  "version": "1.0.0-beta.8",
-  "description": "C糖营养家庭营养助理：查食物营养与膳食参考量、算家人每日目标、评价食谱、记住家庭饮食情况，安排一顿到一周的饭与买菜清单。",
+  "name": "sanliangban",
+  "version": "1.0.0-beta.9",
+  "description": "三两半家庭营养助理：查食物营养与膳食参考量、算家人每日目标、评价食谱、记住家庭饮食情况，安排一顿到一周的饭与买菜清单。",
   "author": {
-    "name": "C糖营养助手项目团队"
+    "name": "三两半项目团队"
   },
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "C糖营养",
+    "displayName": "三两半",
     "shortDescription": "按全家每人营养需求，安排一顿到一周的饭与买菜清单。",
     "longDescription": "记住全家每个人的身体情况、饮食偏好与家常菜，帮你查食物营养、算每日目标、评价食谱，并安排一顿到一周的家常食谱与分批买菜清单。",
-    "developerName": "C糖营养助手项目团队",
+    "developerName": "三两半项目团队",
     "category": "Lifestyle",
     "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png",

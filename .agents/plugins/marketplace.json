@@ -1,14 +1,14 @@
 {
-  "name": "ctang-cloud-marketplace",
+  "name": "sanliangban-marketplace",
   "interface": {
-    "displayName": "C糖营养"
+    "displayName": "三两半"
   },
   "plugins": [
     {
-      "name": "ctang-cloud",
+      "name": "sanliangban",
       "source": {
         "source": "local",
-        "path": "./plugins/ctang-cloud"
+        "path": "./plugins/sanliangban"
       },
       "policy": {
         "installation": "AVAILABLE",
