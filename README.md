@@ -3,6 +3,8 @@
 
 # 三两半 Codex 插件
 
-在 Codex 中添加本仓库为插件市场（`sanliangban-marketplace`），然后安装「三两半」（`sanliangban`），并按提示执行 `codex -c features.secret_auth_storage=true mcp login sanliangban` 完成登录。
+开放免费注册，填常用邮箱收 6 位验证码 1 分钟开通，自动获赠 **14 天全功能免费试用**（无需邀请码）。
 
-产品介绍、多端接入指南与 WorkBuddy 安装包：https://sanliangban.selvaluo.com/
+在 Codex 中添加本仓库为插件市场（`sanliangban-marketplace`），然后安装「三两半」（`sanliangban`），并按提示执行 `codex -c features.secret_auth_storage=true mcp login sanliangban` 完成网页登录授权。
+
+产品介绍、免费注册、多端接入指南与 WorkBuddy 安装包：https://sanliangban.selvaluo.com/
